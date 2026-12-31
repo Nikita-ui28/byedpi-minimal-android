@@ -2,12 +2,28 @@
 <resources>
     <string-array name="connection_strategy_names">
         <item>Авто (рекомендуется)</item>
+        <item>Стратегия 1</item>
+        <item>Стратегия 2</item>
+        <item>Стратегия 3</item>
+        <item>Стратегия 4</item>
+        <item>Стратегия 5</item>
+        <item>Стратегия 6</item>
+        <item>Стратегия 7 (MD5, может не поддерживаться)</item>
+        <item>Стратегия 8</item>
         <item>Split</item>
         <item>Disorder</item>
         <item>Fake</item>
     </string-array>
     <string-array name="connection_strategy_values">
         <item>auto</item>
+        <item>preset_1</item>
+        <item>preset_2</item>
+        <item>preset_3</item>
+        <item>preset_4</item>
+        <item>preset_5</item>
+        <item>preset_6</item>
+        <item>preset_7</item>
+        <item>preset_8</item>
         <item>split</item>
         <item>disorder</item>
         <item>fake</item>

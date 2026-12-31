@@ -18,6 +18,14 @@ enum class ConnectionStrategy(
     val arguments: String,
 ) {
     Auto("auto", "--disorder 1 --auto=torst --tlsrec 1+s"),
+    Preset1("preset_1", "-s1 -o1 -Ar -o1 -At -f-1 -r1+s -As"),
+    Preset2("preset_2", "-o1 -o25+s -T3 -At"),
+    Preset3("preset_3", "-q1 -r25+s"),
+    Preset4("preset_4", "-d1 -s25+s -d30+s"),
+    Preset5("preset_5", "-s3+s -d20+s -s2 -d3"),
+    Preset6("preset_6", "-o1+s -d3+s -a2"),
+    Preset7("preset_7", "-f-1 --md5sig -r1+s -a2"),
+    Preset8("preset_8", "-o1 -a2"),
     Split("split", "--split 1+s"),
     Disorder("disorder", "--disorder 1"),
     Fake("fake", "--fake -1 --ttl 8");
